@@ -1,0 +1,35 @@
+[project]
+name = "agent-slo-check"
+version = "0.1.0"
+description = "Can you trust your AI agent's SLO? Checks for judge error, clustered runs, alerts that can never fire, and retries that cannot help."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+authors = [{ name = "Ajin Baby" }]
+keywords = ["ai", "agents", "slo", "sre", "reliability", "error-budget", "burn-rate", "llm-judge", "evaluation"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://cloudandsre.com"
+Repository = "https://github.com/ajinb/agent-slo-check"
+
+[project.scripts]
+agent-slo-check = "agent_slo_check.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_slo_check"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,600 @@
+{"task": "ticket-000", "judged": "good", "truth": "good"}
+{"task": "ticket-000", "judged": "good"}
+{"task": "ticket-000", "judged": "good"}
+{"task": "ticket-000", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-000", "judged": "good"}
+{"task": "ticket-001", "judged": "good", "truth": "good"}
+{"task": "ticket-001", "judged": "good", "truth": "good"}
+{"task": "ticket-001", "judged": "good"}
+{"task": "ticket-001", "judged": "good", "truth": "good"}
+{"task": "ticket-001", "judged": "good"}
+{"task": "ticket-002", "judged": "good"}
+{"task": "ticket-002", "judged": "good"}
+{"task": "ticket-002", "judged": "good"}
+{"task": "ticket-002", "judged": "good"}
+{"task": "ticket-002", "judged": "good", "truth": "good"}
+{"task": "ticket-003", "judged": "good"}
+{"task": "ticket-003", "judged": "good"}
+{"task": "ticket-003", "judged": "good"}
+{"task": "ticket-003", "judged": "bad"}
+{"task": "ticket-003", "judged": "good"}
+{"task": "ticket-004", "judged": "good", "truth": "good"}
+{"task": "ticket-004", "judged": "good"}
+{"task": "ticket-004", "judged": "good"}
+{"task": "ticket-004", "judged": "good"}
+{"task": "ticket-004", "judged": "good"}
+{"task": "ticket-005", "judged": "good"}
+{"task": "ticket-005", "judged": "good", "truth": "good"}
+{"task": "ticket-005", "judged": "good"}
+{"task": "ticket-005", "judged": "good"}
+{"task": "ticket-005", "judged": "good", "truth": "good"}
+{"task": "ticket-006", "judged": "good"}
+{"task": "ticket-006", "judged": "good", "truth": "good"}
+{"task": "ticket-006", "judged": "good", "truth": "good"}
+{"task": "ticket-006", "judged": "good"}
+{"task": "ticket-006", "judged": "good"}
+{"task": "ticket-007", "judged": "good"}
+{"task": "ticket-007", "judged": "good"}
+{"task": "ticket-007", "judged": "good", "truth": "good"}
+{"task": "ticket-007", "judged": "bad"}
+{"task": "ticket-007", "judged": "good", "truth": "good"}
+{"task": "ticket-008", "judged": "good"}
+{"task": "ticket-008", "judged": "good"}
+{"task": "ticket-008", "judged": "bad"}
+{"task": "ticket-008", "judged": "good"}
+{"task": "ticket-008", "judged": "good"}
+{"task": "ticket-009", "judged": "good"}
+{"task": "ticket-009", "judged": "good"}
+{"task": "ticket-009", "judged": "good"}
+{"task": "ticket-009", "judged": "good"}
+{"task": "ticket-009", "judged": "good"}
+{"task": "ticket-010", "judged": "good"}
+{"task": "ticket-010", "judged": "good", "truth": "good"}
+{"task": "ticket-010", "judged": "good"}
+{"task": "ticket-010", "judged": "good"}
+{"task": "ticket-010", "judged": "good"}
+{"task": "ticket-011", "judged": "good"}
+{"task": "ticket-011", "judged": "good"}
+{"task": "ticket-011", "judged": "good", "truth": "good"}
+{"task": "ticket-011", "judged": "good"}
+{"task": "ticket-011", "judged": "good"}
+{"task": "ticket-012", "judged": "good"}
+{"task": "ticket-012", "judged": "good"}
+{"task": "ticket-012", "judged": "good"}
+{"task": "ticket-012", "judged": "good", "truth": "good"}
+{"task": "ticket-012", "judged": "good"}
+{"task": "ticket-013", "judged": "good"}
+{"task": "ticket-013", "judged": "good"}
+{"task": "ticket-013", "judged": "good"}
+{"task": "ticket-013", "judged": "good"}
+{"task": "ticket-013", "judged": "good"}
+{"task": "ticket-014", "judged": "good"}
+{"task": "ticket-014", "judged": "good"}
+{"task": "ticket-014", "judged": "good"}
+{"task": "ticket-014", "judged": "bad", "truth": "good"}
+{"task": "ticket-014", "judged": "bad"}
+{"task": "ticket-015", "judged": "good"}
+{"task": "ticket-015", "judged": "good"}
+{"task": "ticket-015", "judged": "good"}
+{"task": "ticket-015", "judged": "good"}
+{"task": "ticket-015", "judged": "good"}
+{"task": "ticket-016", "judged": "good"}
+{"task": "ticket-016", "judged": "good"}
+{"task": "ticket-016", "judged": "good", "truth": "good"}
+{"task": "ticket-016", "judged": "good"}
+{"task": "ticket-016", "judged": "good"}
+{"task": "ticket-017", "judged": "good"}
+{"task": "ticket-017", "judged": "good", "truth": "good"}
+{"task": "ticket-017", "judged": "good"}
+{"task": "ticket-017", "judged": "good", "truth": "bad"}
+{"task": "ticket-017", "judged": "good"}
+{"task": "ticket-018", "judged": "good"}
+{"task": "ticket-018", "judged": "bad", "truth": "bad"}
+{"task": "ticket-018", "judged": "bad", "truth": "bad"}
+{"task": "ticket-018", "judged": "bad", "truth": "bad"}
+{"task": "ticket-018", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-019", "judged": "good"}
+{"task": "ticket-019", "judged": "good"}
+{"task": "ticket-019", "judged": "good", "truth": "good"}
+{"task": "ticket-019", "judged": "good"}
+{"task": "ticket-019", "judged": "good"}
+{"task": "ticket-020", "judged": "good"}
+{"task": "ticket-020", "judged": "good"}
+{"task": "ticket-020", "judged": "good", "truth": "good"}
+{"task": "ticket-020", "judged": "good"}
+{"task": "ticket-020", "judged": "good"}
+{"task": "ticket-021", "judged": "bad", "truth": "good"}
+{"task": "ticket-021", "judged": "good"}
+{"task": "ticket-021", "judged": "bad"}
+{"task": "ticket-021", "judged": "good"}
+{"task": "ticket-021", "judged": "bad"}
+{"task": "ticket-022", "judged": "good"}
+{"task": "ticket-022", "judged": "good"}
+{"task": "ticket-022", "judged": "good", "truth": "good"}
+{"task": "ticket-022", "judged": "good"}
+{"task": "ticket-022", "judged": "good", "truth": "good"}
+{"task": "ticket-023", "judged": "good"}
+{"task": "ticket-023", "judged": "bad"}
+{"task": "ticket-023", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-023", "judged": "good"}
+{"task": "ticket-023", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-024", "judged": "good"}
+{"task": "ticket-024", "judged": "good"}
+{"task": "ticket-024", "judged": "bad"}
+{"task": "ticket-024", "judged": "good"}
+{"task": "ticket-024", "judged": "good"}
+{"task": "ticket-025", "judged": "good"}
+{"task": "ticket-025", "judged": "good"}
+{"task": "ticket-025", "judged": "good"}
+{"task": "ticket-025", "judged": "good", "truth": "good"}
+{"task": "ticket-025", "judged": "good"}
+{"task": "ticket-026", "judged": "bad", "truth": "bad"}
+{"task": "ticket-026", "judged": "bad"}
+{"task": "ticket-026", "judged": "good", "truth": "bad"}
+{"task": "ticket-026", "judged": "good"}
+{"task": "ticket-026", "judged": "good", "truth": "bad"}
+{"task": "ticket-027", "judged": "bad", "errored": true}
+{"task": "ticket-027", "judged": "bad", "truth": "bad"}
+{"task": "ticket-027", "judged": "good", "truth": "good"}
+{"task": "ticket-027", "judged": "good"}
+{"task": "ticket-027", "judged": "bad", "truth": "bad"}
+{"task": "ticket-028", "judged": "good"}
+{"task": "ticket-028", "judged": "good"}
+{"task": "ticket-028", "judged": "good", "truth": "good"}
+{"task": "ticket-028", "judged": "good", "truth": "good"}
+{"task": "ticket-028", "judged": "good"}
+{"task": "ticket-029", "judged": "good"}
+{"task": "ticket-029", "judged": "bad", "errored": true}
+{"task": "ticket-029", "judged": "good"}
+{"task": "ticket-029", "judged": "good"}
+{"task": "ticket-029", "judged": "bad"}
+{"task": "ticket-030", "judged": "bad"}
+{"task": "ticket-030", "judged": "good", "truth": "bad"}
+{"task": "ticket-030", "judged": "bad"}
+{"task": "ticket-030", "judged": "good"}
+{"task": "ticket-030", "judged": "good"}
+{"task": "ticket-031", "judged": "good", "truth": "good"}
+{"task": "ticket-031", "judged": "good"}
+{"task": "ticket-031", "judged": "good", "truth": "good"}
+{"task": "ticket-031", "judged": "good"}
+{"task": "ticket-031", "judged": "good"}
+{"task": "ticket-032", "judged": "good"}
+{"task": "ticket-032", "judged": "good"}
+{"task": "ticket-032", "judged": "good"}
+{"task": "ticket-032", "judged": "good", "truth": "good"}
+{"task": "ticket-032", "judged": "good"}
+{"task": "ticket-033", "judged": "good"}
+{"task": "ticket-033", "judged": "bad", "truth": "good"}
+{"task": "ticket-033", "judged": "good"}
+{"task": "ticket-033", "judged": "good", "truth": "good"}
+{"task": "ticket-033", "judged": "good"}
+{"task": "ticket-034", "judged": "bad", "truth": "bad"}
+{"task": "ticket-034", "judged": "good"}
+{"task": "ticket-034", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-034", "judged": "good"}
+{"task": "ticket-034", "judged": "bad"}
+{"task": "ticket-035", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-035", "judged": "good"}
+{"task": "ticket-035", "judged": "good", "truth": "good"}
+{"task": "ticket-035", "judged": "good"}
+{"task": "ticket-035", "judged": "good"}
+{"task": "ticket-036", "judged": "good"}
+{"task": "ticket-036", "judged": "good"}
+{"task": "ticket-036", "judged": "bad", "truth": "bad"}
+{"task": "ticket-036", "judged": "good"}
+{"task": "ticket-036", "judged": "good"}
+{"task": "ticket-037", "judged": "good"}
+{"task": "ticket-037", "judged": "good"}
+{"task": "ticket-037", "judged": "good", "truth": "good"}
+{"task": "ticket-037", "judged": "good"}
+{"task": "ticket-037", "judged": "good"}
+{"task": "ticket-038", "judged": "good"}
+{"task": "ticket-038", "judged": "good"}
+{"task": "ticket-038", "judged": "good"}
+{"task": "ticket-038", "judged": "good", "truth": "good"}
+{"task": "ticket-038", "judged": "good"}
+{"task": "ticket-039", "judged": "good"}
+{"task": "ticket-039", "judged": "good"}
+{"task": "ticket-039", "judged": "good"}
+{"task": "ticket-039", "judged": "good"}
+{"task": "ticket-039", "judged": "good"}
+{"task": "ticket-040", "judged": "good"}
+{"task": "ticket-040", "judged": "good"}
+{"task": "ticket-040", "judged": "good"}
+{"task": "ticket-040", "judged": "good", "truth": "good"}
+{"task": "ticket-040", "judged": "good"}
+{"task": "ticket-041", "judged": "good"}
+{"task": "ticket-041", "judged": "good"}
+{"task": "ticket-041", "judged": "good"}
+{"task": "ticket-041", "judged": "good", "truth": "good"}
+{"task": "ticket-041", "judged": "good"}
+{"task": "ticket-042", "judged": "good"}
+{"task": "ticket-042", "judged": "good"}
+{"task": "ticket-042", "judged": "good"}
+{"task": "ticket-042", "judged": "good", "truth": "good"}
+{"task": "ticket-042", "judged": "good", "truth": "good"}
+{"task": "ticket-043", "judged": "good", "truth": "bad"}
+{"task": "ticket-043", "judged": "good"}
+{"task": "ticket-043", "judged": "good"}
+{"task": "ticket-043", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-043", "judged": "good", "truth": "bad"}
+{"task": "ticket-044", "judged": "good"}
+{"task": "ticket-044", "judged": "good"}
+{"task": "ticket-044", "judged": "good"}
+{"task": "ticket-044", "judged": "bad", "errored": true}
+{"task": "ticket-044", "judged": "good"}
+{"task": "ticket-045", "judged": "good"}
+{"task": "ticket-045", "judged": "good"}
+{"task": "ticket-045", "judged": "good"}
+{"task": "ticket-045", "judged": "good", "truth": "good"}
+{"task": "ticket-045", "judged": "good", "truth": "good"}
+{"task": "ticket-046", "judged": "good", "truth": "good"}
+{"task": "ticket-046", "judged": "good"}
+{"task": "ticket-046", "judged": "good"}
+{"task": "ticket-046", "judged": "bad", "errored": true}
+{"task": "ticket-046", "judged": "bad", "truth": "bad"}
+{"task": "ticket-047", "judged": "good"}
+{"task": "ticket-047", "judged": "good"}
+{"task": "ticket-047", "judged": "good"}
+{"task": "ticket-047", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-047", "judged": "good"}
+{"task": "ticket-048", "judged": "good"}
+{"task": "ticket-048", "judged": "bad"}
+{"task": "ticket-048", "judged": "good"}
+{"task": "ticket-048", "judged": "good"}
+{"task": "ticket-048", "judged": "good"}
+{"task": "ticket-049", "judged": "bad", "truth": "bad"}
+{"task": "ticket-049", "judged": "good", "truth": "good"}
+{"task": "ticket-049", "judged": "good"}
+{"task": "ticket-049", "judged": "good"}
+{"task": "ticket-049", "judged": "good", "truth": "good"}
+{"task": "ticket-050", "judged": "good"}
+{"task": "ticket-050", "judged": "good", "truth": "good"}
+{"task": "ticket-050", "judged": "good", "truth": "good"}
+{"task": "ticket-050", "judged": "good"}
+{"task": "ticket-050", "judged": "good"}
+{"task": "ticket-051", "judged": "bad"}
+{"task": "ticket-051", "judged": "good"}
+{"task": "ticket-051", "judged": "good"}
+{"task": "ticket-051", "judged": "good"}
+{"task": "ticket-051", "judged": "good"}
+{"task": "ticket-052", "judged": "good", "truth": "good"}
+{"task": "ticket-052", "judged": "bad", "truth": "bad"}
+{"task": "ticket-052", "judged": "good"}
+{"task": "ticket-052", "judged": "good", "truth": "good"}
+{"task": "ticket-052", "judged": "good"}
+{"task": "ticket-053", "judged": "good"}
+{"task": "ticket-053", "judged": "good"}
+{"task": "ticket-053", "judged": "good", "truth": "good"}
+{"task": "ticket-053", "judged": "good"}
+{"task": "ticket-053", "judged": "good"}
+{"task": "ticket-054", "judged": "good"}
+{"task": "ticket-054", "judged": "good"}
+{"task": "ticket-054", "judged": "good"}
+{"task": "ticket-054", "judged": "good"}
+{"task": "ticket-054", "judged": "good", "truth": "good"}
+{"task": "ticket-055", "judged": "bad", "errored": true}
+{"task": "ticket-055", "judged": "bad"}
+{"task": "ticket-055", "judged": "good"}
+{"task": "ticket-055", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-055", "judged": "good"}
+{"task": "ticket-056", "judged": "good"}
+{"task": "ticket-056", "judged": "good", "truth": "good"}
+{"task": "ticket-056", "judged": "good"}
+{"task": "ticket-056", "judged": "good"}
+{"task": "ticket-056", "judged": "good"}
+{"task": "ticket-057", "judged": "good"}
+{"task": "ticket-057", "judged": "good", "truth": "good"}
+{"task": "ticket-057", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-057", "judged": "good"}
+{"task": "ticket-057", "judged": "good"}
+{"task": "ticket-058", "judged": "good"}
+{"task": "ticket-058", "judged": "good"}
+{"task": "ticket-058", "judged": "good"}
+{"task": "ticket-058", "judged": "good"}
+{"task": "ticket-058", "judged": "good", "truth": "good"}
+{"task": "ticket-059", "judged": "good"}
+{"task": "ticket-059", "judged": "good"}
+{"task": "ticket-059", "judged": "good", "truth": "good"}
+{"task": "ticket-059", "judged": "good"}
+{"task": "ticket-059", "judged": "good"}
+{"task": "ticket-060", "judged": "good"}
+{"task": "ticket-060", "judged": "good", "truth": "good"}
+{"task": "ticket-060", "judged": "good"}
+{"task": "ticket-060", "judged": "good"}
+{"task": "ticket-060", "judged": "bad"}
+{"task": "ticket-061", "judged": "good"}
+{"task": "ticket-061", "judged": "good"}
+{"task": "ticket-061", "judged": "good"}
+{"task": "ticket-061", "judged": "good"}
+{"task": "ticket-061", "judged": "good"}
+{"task": "ticket-062", "judged": "good"}
+{"task": "ticket-062", "judged": "good"}
+{"task": "ticket-062", "judged": "good"}
+{"task": "ticket-062", "judged": "good"}
+{"task": "ticket-062", "judged": "good"}
+{"task": "ticket-063", "judged": "good"}
+{"task": "ticket-063", "judged": "good"}
+{"task": "ticket-063", "judged": "good"}
+{"task": "ticket-063", "judged": "good"}
+{"task": "ticket-063", "judged": "good"}
+{"task": "ticket-064", "judged": "good"}
+{"task": "ticket-064", "judged": "good"}
+{"task": "ticket-064", "judged": "good"}
+{"task": "ticket-064", "judged": "good"}
+{"task": "ticket-064", "judged": "good"}
+{"task": "ticket-065", "judged": "good"}
+{"task": "ticket-065", "judged": "good"}
+{"task": "ticket-065", "judged": "good"}
+{"task": "ticket-065", "judged": "good"}
+{"task": "ticket-065", "judged": "good", "truth": "good"}
+{"task": "ticket-066", "judged": "good"}
+{"task": "ticket-066", "judged": "good"}
+{"task": "ticket-066", "judged": "good"}
+{"task": "ticket-066", "judged": "good"}
+{"task": "ticket-066", "judged": "good"}
+{"task": "ticket-067", "judged": "good"}
+{"task": "ticket-067", "judged": "good"}
+{"task": "ticket-067", "judged": "good"}
+{"task": "ticket-067", "judged": "good"}
+{"task": "ticket-067", "judged": "good"}
+{"task": "ticket-068", "judged": "good", "truth": "good"}
+{"task": "ticket-068", "judged": "good", "truth": "good"}
+{"task": "ticket-068", "judged": "good"}
+{"task": "ticket-068", "judged": "good"}
+{"task": "ticket-068", "judged": "good"}
+{"task": "ticket-069", "judged": "good"}
+{"task": "ticket-069", "judged": "good", "truth": "good"}
+{"task": "ticket-069", "judged": "good"}
+{"task": "ticket-069", "judged": "good"}
+{"task": "ticket-069", "judged": "good"}
+{"task": "ticket-070", "judged": "bad", "truth": "good"}
+{"task": "ticket-070", "judged": "good", "truth": "good"}
+{"task": "ticket-070", "judged": "good"}
+{"task": "ticket-070", "judged": "bad"}
+{"task": "ticket-070", "judged": "good", "truth": "good"}
+{"task": "ticket-071", "judged": "good"}
+{"task": "ticket-071", "judged": "good"}
+{"task": "ticket-071", "judged": "good"}
+{"task": "ticket-071", "judged": "good"}
+{"task": "ticket-071", "judged": "good"}
+{"task": "ticket-072", "judged": "bad", "errored": true}
+{"task": "ticket-072", "judged": "good"}
+{"task": "ticket-072", "judged": "good"}
+{"task": "ticket-072", "judged": "good"}
+{"task": "ticket-072", "judged": "bad"}
+{"task": "ticket-073", "judged": "good"}
+{"task": "ticket-073", "judged": "good", "truth": "good"}
+{"task": "ticket-073", "judged": "good"}
+{"task": "ticket-073", "judged": "good"}
+{"task": "ticket-073", "judged": "good"}
+{"task": "ticket-074", "judged": "good"}
+{"task": "ticket-074", "judged": "good"}
+{"task": "ticket-074", "judged": "good"}
+{"task": "ticket-074", "judged": "good"}
+{"task": "ticket-074", "judged": "bad", "truth": "good"}
+{"task": "ticket-075", "judged": "good", "truth": "good"}
+{"task": "ticket-075", "judged": "good"}
+{"task": "ticket-075", "judged": "good", "truth": "good"}
+{"task": "ticket-075", "judged": "good"}
+{"task": "ticket-075", "judged": "good", "truth": "good"}
+{"task": "ticket-076", "judged": "good"}
+{"task": "ticket-076", "judged": "bad"}
+{"task": "ticket-076", "judged": "good"}
+{"task": "ticket-076", "judged": "good"}
+{"task": "ticket-076", "judged": "good"}
+{"task": "ticket-077", "judged": "good", "truth": "good"}
+{"task": "ticket-077", "judged": "good"}
+{"task": "ticket-077", "judged": "good"}
+{"task": "ticket-077", "judged": "good"}
+{"task": "ticket-077", "judged": "good", "truth": "good"}
+{"task": "ticket-078", "judged": "good"}
+{"task": "ticket-078", "judged": "good"}
+{"task": "ticket-078", "judged": "good"}
+{"task": "ticket-078", "judged": "good"}
+{"task": "ticket-078", "judged": "good"}
+{"task": "ticket-079", "judged": "good"}
+{"task": "ticket-079", "judged": "good", "truth": "good"}
+{"task": "ticket-079", "judged": "good"}
+{"task": "ticket-079", "judged": "good"}
+{"task": "ticket-079", "judged": "good"}
+{"task": "ticket-080", "judged": "good"}
+{"task": "ticket-080", "judged": "good"}
+{"task": "ticket-080", "judged": "good"}
+{"task": "ticket-080", "judged": "good", "truth": "good"}
+{"task": "ticket-080", "judged": "good"}
+{"task": "ticket-081", "judged": "good", "truth": "good"}
+{"task": "ticket-081", "judged": "good", "truth": "good"}
+{"task": "ticket-081", "judged": "good"}
+{"task": "ticket-081", "judged": "good"}
+{"task": "ticket-081", "judged": "good"}
+{"task": "ticket-082", "judged": "good", "truth": "good"}
+{"task": "ticket-082", "judged": "good"}
+{"task": "ticket-082", "judged": "bad"}
+{"task": "ticket-082", "judged": "good"}
+{"task": "ticket-082", "judged": "bad", "truth": "good"}
+{"task": "ticket-083", "judged": "good", "truth": "good"}
+{"task": "ticket-083", "judged": "good", "truth": "bad"}
+{"task": "ticket-083", "judged": "good"}
+{"task": "ticket-083", "judged": "good"}
+{"task": "ticket-083", "judged": "bad", "truth": "bad"}
+{"task": "ticket-084", "judged": "bad", "truth": "bad"}
+{"task": "ticket-084", "judged": "good"}
+{"task": "ticket-084", "judged": "good"}
+{"task": "ticket-084", "judged": "good", "truth": "good"}
+{"task": "ticket-084", "judged": "good"}
+{"task": "ticket-085", "judged": "good"}
+{"task": "ticket-085", "judged": "good"}
+{"task": "ticket-085", "judged": "good"}
+{"task": "ticket-085", "judged": "good"}
+{"task": "ticket-085", "judged": "good"}
+{"task": "ticket-086", "judged": "bad", "truth": "good"}
+{"task": "ticket-086", "judged": "good"}
+{"task": "ticket-086", "judged": "good"}
+{"task": "ticket-086", "judged": "good"}
+{"task": "ticket-086", "judged": "good"}
+{"task": "ticket-087", "judged": "good", "truth": "bad"}
+{"task": "ticket-087", "judged": "good"}
+{"task": "ticket-087", "judged": "bad", "truth": "bad"}
+{"task": "ticket-087", "judged": "good"}
+{"task": "ticket-087", "judged": "good", "truth": "good"}
+{"task": "ticket-088", "judged": "good"}
+{"task": "ticket-088", "judged": "good", "truth": "good"}
+{"task": "ticket-088", "judged": "good"}
+{"task": "ticket-088", "judged": "good"}
+{"task": "ticket-088", "judged": "good"}
+{"task": "ticket-089", "judged": "good"}
+{"task": "ticket-089", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-089", "judged": "bad", "errored": true}
+{"task": "ticket-089", "judged": "good"}
+{"task": "ticket-089", "judged": "good"}
+{"task": "ticket-090", "judged": "good"}
+{"task": "ticket-090", "judged": "good", "truth": "good"}
+{"task": "ticket-090", "judged": "good", "truth": "good"}
+{"task": "ticket-090", "judged": "good"}
+{"task": "ticket-090", "judged": "good"}
+{"task": "ticket-091", "judged": "good"}
+{"task": "ticket-091", "judged": "good"}
+{"task": "ticket-091", "judged": "good", "truth": "good"}
+{"task": "ticket-091", "judged": "good"}
+{"task": "ticket-091", "judged": "good"}
+{"task": "ticket-092", "judged": "good"}
+{"task": "ticket-092", "judged": "good"}
+{"task": "ticket-092", "judged": "good"}
+{"task": "ticket-092", "judged": "good"}
+{"task": "ticket-092", "judged": "good", "truth": "good"}
+{"task": "ticket-093", "judged": "good"}
+{"task": "ticket-093", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-093", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-093", "judged": "bad"}
+{"task": "ticket-093", "judged": "bad", "truth": "bad"}
+{"task": "ticket-094", "judged": "good"}
+{"task": "ticket-094", "judged": "good"}
+{"task": "ticket-094", "judged": "good"}
+{"task": "ticket-094", "judged": "good"}
+{"task": "ticket-094", "judged": "good"}
+{"task": "ticket-095", "judged": "good"}
+{"task": "ticket-095", "judged": "good"}
+{"task": "ticket-095", "judged": "good"}
+{"task": "ticket-095", "judged": "good"}
+{"task": "ticket-095", "judged": "good"}
+{"task": "ticket-096", "judged": "good"}
+{"task": "ticket-096", "judged": "good"}
+{"task": "ticket-096", "judged": "good"}
+{"task": "ticket-096", "judged": "bad", "truth": "good"}
+{"task": "ticket-096", "judged": "good", "truth": "good"}
+{"task": "ticket-097", "judged": "good"}
+{"task": "ticket-097", "judged": "bad", "truth": "bad", "errored": true}
+{"task": "ticket-097", "judged": "good"}
+{"task": "ticket-097", "judged": "good"}
+{"task": "ticket-097", "judged": "good"}
+{"task": "ticket-098", "judged": "good"}
+{"task": "ticket-098", "judged": "bad"}
+{"task": "ticket-098", "judged": "good"}
+{"task": "ticket-098", "judged": "good"}
+{"task": "ticket-098", "judged": "good"}
+{"task": "ticket-099", "judged": "good"}
+{"task": "ticket-099", "judged": "good"}
+{"task": "ticket-099", "judged": "good"}
+{"task": "ticket-099", "judged": "good"}
+{"task": "ticket-099", "judged": "good"}
+{"task": "ticket-100", "judged": "good"}
+{"task": "ticket-100", "judged": "good"}
+{"task": "ticket-100", "judged": "bad", "truth": "bad"}
+{"task": "ticket-100", "judged": "good"}
+{"task": "ticket-100", "judged": "good"}
+{"task": "ticket-101", "judged": "bad", "truth": "bad"}
+{"task": "ticket-101", "judged": "good"}
+{"task": "ticket-101", "judged": "good", "truth": "bad"}
+{"task": "ticket-101", "judged": "bad"}
+{"task": "ticket-101", "judged": "good"}
+{"task": "ticket-102", "judged": "good"}
+{"task": "ticket-102", "judged": "good", "truth": "good"}
+{"task": "ticket-102", "judged": "good"}
+{"task": "ticket-102", "judged": "good"}
+{"task": "ticket-102", "judged": "good"}
+{"task": "ticket-103", "judged": "good"}
+{"task": "ticket-103", "judged": "good", "truth": "good"}
+{"task": "ticket-103", "judged": "good", "truth": "good"}
+{"task": "ticket-103", "judged": "good"}
+{"task": "ticket-103", "judged": "bad", "truth": "bad"}
+{"task": "ticket-104", "judged": "good"}
+{"task": "ticket-104", "judged": "good"}
+{"task": "ticket-104", "judged": "good"}
+{"task": "ticket-104", "judged": "good"}
+{"task": "ticket-104", "judged": "bad", "truth": "bad"}
+{"task": "ticket-105", "judged": "good"}
+{"task": "ticket-105", "judged": "bad", "truth": "bad"}
+{"task": "ticket-105", "judged": "good"}
+{"task": "ticket-105", "judged": "bad", "truth": "bad"}
+{"task": "ticket-105", "judged": "good"}
+{"task": "ticket-106", "judged": "good", "truth": "good"}
+{"task": "ticket-106", "judged": "good"}
+{"task": "ticket-106", "judged": "good"}
+{"task": "ticket-106", "judged": "good"}
+{"task": "ticket-106", "judged": "good"}
+{"task": "ticket-107", "judged": "bad", "truth": "bad"}
+{"task": "ticket-107", "judged": "good"}
+{"task": "ticket-107", "judged": "good"}
+{"task": "ticket-107", "judged": "bad", "errored": true}
+{"task": "ticket-107", "judged": "bad", "truth": "bad"}
+{"task": "ticket-108", "judged": "good"}
+{"task": "ticket-108", "judged": "good"}
+{"task": "ticket-108", "judged": "good"}
+{"task": "ticket-108", "judged": "good", "truth": "good"}
+{"task": "ticket-108", "judged": "good"}
+{"task": "ticket-109", "judged": "good"}
+{"task": "ticket-109", "judged": "good"}
+{"task": "ticket-109", "judged": "good"}
+{"task": "ticket-109", "judged": "good"}
+{"task": "ticket-109", "judged": "good", "truth": "good"}
+{"task": "ticket-110", "judged": "good"}
+{"task": "ticket-110", "judged": "good"}
+{"task": "ticket-110", "judged": "good"}
+{"task": "ticket-110", "judged": "good", "truth": "good"}
+{"task": "ticket-110", "judged": "good", "truth": "good"}
+{"task": "ticket-111", "judged": "good"}
+{"task": "ticket-111", "judged": "good"}
+{"task": "ticket-111", "judged": "good"}
+{"task": "ticket-111", "judged": "good"}
+{"task": "ticket-111", "judged": "good"}
+{"task": "ticket-112", "judged": "good"}
+{"task": "ticket-112", "judged": "good"}
+{"task": "ticket-112", "judged": "good"}
+{"task": "ticket-112", "judged": "good"}
+{"task": "ticket-112", "judged": "good"}
+{"task": "ticket-113", "judged": "good"}
+{"task": "ticket-113", "judged": "good", "truth": "good"}
+{"task": "ticket-113", "judged": "good"}
+{"task": "ticket-113", "judged": "good"}
+{"task": "ticket-113", "judged": "good"}
+{"task": "ticket-114", "judged": "good"}
+{"task": "ticket-114", "judged": "good"}
+{"task": "ticket-114", "judged": "good"}
+{"task": "ticket-114", "judged": "good"}
+{"task": "ticket-114", "judged": "good"}
+{"task": "ticket-115", "judged": "good"}
+{"task": "ticket-115", "judged": "good", "truth": "good"}
+{"task": "ticket-115", "judged": "good"}
+{"task": "ticket-115", "judged": "good"}
+{"task": "ticket-115", "judged": "good", "truth": "good"}
+{"task": "ticket-116", "judged": "good"}
+{"task": "ticket-116", "judged": "good"}
+{"task": "ticket-116", "judged": "good"}
+{"task": "ticket-116", "judged": "good", "truth": "good"}
+{"task": "ticket-116", "judged": "good"}
+{"task": "ticket-117", "judged": "bad", "truth": "bad"}
+{"task": "ticket-117", "judged": "good"}
+{"task": "ticket-117", "judged": "good"}
+{"task": "ticket-117", "judged": "good"}
+{"task": "ticket-117", "judged": "bad"}
+{"task": "ticket-118", "judged": "good", "truth": "good"}
+{"task": "ticket-118", "judged": "bad", "truth": "good"}
+{"task": "ticket-118", "judged": "good", "truth": "good"}
+{"task": "ticket-118", "judged": "good"}
+{"task": "ticket-118", "judged": "good"}
+{"task": "ticket-119", "judged": "good"}
+{"task": "ticket-119", "judged": "good"}
+{"task": "ticket-119", "judged": "good"}
+{"task": "ticket-119", "judged": "good"}
+{"task": "ticket-119", "judged": "bad"}
