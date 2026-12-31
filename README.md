@@ -151,6 +151,11 @@ true rate  agreement  tasks x runs  judge passes good/bad     raw  audited   too
 
 Those run or compare your SLOs. This one checks whether the numbers can support them.
 
+## Background
+
+- [What Is Agent Reliability Engineering?](https://cloudandsre.com/blog/what-is-agent-reliability-engineering/) One bug, ten attempts, five fixes ([video](https://youtu.be/Qrw-ZdAZRmU)).
+- [90% of the Agent's Runs Finished. Fewer Than Half Worked.](https://cloudandsre.com/blog/agent-sli-finished-is-not-worked/) Why the signal matters more than the target ([video](https://youtu.be/L0K6KqYtYRU)).
+
 ## Method
 
 - Success rate: two-phase (double) sampling, with the judge as the cheap first phase and audits as the second.
