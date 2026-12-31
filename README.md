@@ -8,7 +8,7 @@
 Setting a target for an agent is easy. The number behind it is where things go wrong:
 
 - **The judge is wrong sometimes.** Success is usually scored by an LLM or a heuristic, and its mistakes land in your error budget.
-- **Runs are not independent.** Five runs of the same hard task fail together. 600 runs can be worth 112.
+- **Runs are not independent.** Five runs of the same hard task tend to fail together, so 600 runs tell you less than 600 different tasks would.
 - **Some alerts can never fire.** At a 90% objective, the usual 14.4x burn-rate page needs 144% of runs to be bad.
 - **Retries miss quiet failures.** You can only retry a failure you noticed.
 
@@ -45,7 +45,7 @@ error budget spent     1.9x (the judge alone would say 1.4x)
 verdict                MISSED
 ```
 
-The judge says 86.5%. The audits say it passes some bad runs and fails some good ones, and the interval shows how sure you can be. The verdict is `MET`, `MISSED` or `CANNOT TELL`. Add `--gate` in CI to exit 1 on a miss and 3 when there isn't enough evidence.
+The judge says 86.5%. The audits say it passes some bad runs and fails some good ones, and the interval shows how sure you can be. The "112 independent runs" covers both problems: repeated tasks, and a judge that only 148 audits can vouch for. The verdict is `MET`, `MISSED` or `CANNOT TELL`. Add `--gate` in CI to exit 1 on a miss and 3 when there isn't enough evidence.
 
 ## 2. Would the alerts work?
 
